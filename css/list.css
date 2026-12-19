@@ -23,12 +23,12 @@
 }
 
 .card:hover {
-    transition: .1s
+    transition: .1s;
     background: var(--transparent-bg);
 }
 
 .card:not(:hover) {
-    transition: .4s
+    transition: .4s;
 }
 
 .card img {
