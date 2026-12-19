@@ -24,7 +24,7 @@
 
 .card:hover {
     transition: .1s;
-    background-color: var(--transparent-bg);
+    background: var(--border-color);
 }
 
 .card:not(:hover) {
