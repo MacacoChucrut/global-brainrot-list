@@ -24,7 +24,7 @@
 
 .card:hover {
     transition: .1s;
-    filter: brightness(110%);
+    filter: brightness(150%);
 }
 
 .card:not(:hover) {
