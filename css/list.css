@@ -24,6 +24,7 @@
 
 .card:hover {
     transition: .1s;
+    scale: 1.1;
     filter: brightness(150%);
 }
 
