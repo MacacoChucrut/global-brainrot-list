@@ -12,7 +12,7 @@
 }
 
 .card {
-    background-color: var(--transparent-bg);
+    background: var(--transparent-bg);
     border: solid 1px var(--border-color);
     border-radius: 1rem;
     margin: 0 0 2rem 0;
@@ -20,6 +20,15 @@
     display: flex;
     align-items: center;
     user-select: none;
+}
+
+.card:hover {
+    transition: .1s
+    background: var(--transparent-bg);
+}
+
+.card:not(:hover) {
+    transition: .4s
 }
 
 .card img {
